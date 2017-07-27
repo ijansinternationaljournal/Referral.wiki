@@ -46,7 +46,7 @@ Garima Gupta and Atul Mishra, YMCA University of Science & Technology, India</td
 Sonal Shrivastava, Chetan Agrawal and Anurag Jain, Radharaman Institute of Technology & Science Bhopal, India</td>
 </tr>
 <tr>
-<td height="23">Some Aspects of Wireless Sensor Networks
+<td height="23"><a http://airccse.org/journal/ijans/papers/5115ijans02.pdf" target="_blank" rel="noopener">Some Aspects of Wireless Sensor Networks
 Yogesh Kumar Fulara, PEC University of Technology, India</td>
 </tr>
 </tbody>
